@@ -1,13 +1,6 @@
 module.exports = {
-  versao: "3.0.6",
-  mensagem: "☘️ ATUALIZAÇÃO — AtlasBot-MD
-
-🧩 Sistema AFK individual por grupo.
-🧩 Novo sistema de banners em 3 comandos.
-🧩 Implementação do sistema Anti-Link.
-🧩 Sistema de boas-vindas aprimorado.
-
-☘️ Mais recursos, segurança e melhorias para o seu grupo!",
+  versao: "3.0.7",
+  mensagem: "☘️ Atualização: AFK por grupo, banners em 3 comandos, sistema Anti-Link e boas-vindas aprimoradas!",
   data: "2026-11-26",
   urlZip: "https://github.com/paulojn222-hue/SukunaBot-MD/raw/main/downloads/hoshino-atualizacao-completa.zip"
 };
